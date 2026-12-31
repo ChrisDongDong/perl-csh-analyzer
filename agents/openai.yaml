@@ -1,0 +1,4 @@
+interface:
+  display_name: "Perl 与 csh 行为分析"
+  short_description: "追踪 Perl、csh 和 tcsh 脚本的调用、变量、文件与退出状态"
+  default_prompt: "使用 $perl-csh-analyzer 从入口脚本追踪执行顺序、变量变化、文件操作和错误传播，附上源码位置。"
